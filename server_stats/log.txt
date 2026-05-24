@@ -1,0 +1,4 @@
+Temperature: 48 - Status: COOL
+Temperature: 45 - Status: COOL
+Temperature: 46 - Status: COOL
+Temperature: 25 - Status: COOL
